@@ -274,7 +274,7 @@ strong { color: var(--text); font-weight: 600; }
   .logo-text { display: none; }
   .hero { padding: 72px 0 56px; }
   .hero-inner { grid-template-columns: 1fr; gap: 40px; }
-  .hero-photo { order: -1; justify-self: start; max-width: 200px; }
+  .hero-photo { order: -1; justify-self: start; width: 200px; }
   .section { padding: 72px 0; }
   .card, .project { padding: 22px; }
   .card-top { flex-direction: column; gap: 8px; }
