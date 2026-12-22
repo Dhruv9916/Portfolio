@@ -64,6 +64,7 @@
     <!-- ===== Hero ===== -->
     <section class="hero">
       <div class="container hero-inner">
+        <div class="hero-text">
         <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span> Software Engineer @ Paytm · Noida, India</p>
         <h1 class="reveal">I build <span class="grad">high-throughput, event-driven</span> backend systems.</h1>
         <p class="lead reveal">
@@ -86,6 +87,13 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.48 0a1.37 1.37 0 0 0-.96.44L7.12 6.21l-2.9 3.12a5.3 5.3 0 0 0-1.3 2.27 5.1 5.1 0 0 0 .07 2.81c.17.53.42 1.03.75 1.48.16.24.34.46.54.67l4.36 4.6a5.53 5.53 0 0 0 7.77.13l2.55-2.47a1.38 1.38 0 1 0-1.92-1.98l-2.55 2.47a2.77 2.77 0 0 1-3.86-.06l-4.32-4.58a2.4 2.4 0 0 1-.09-3.29l2.93-3.16 5.37-5.75A1.38 1.38 0 0 0 13.48 0zm-2.87 13.84a1.38 1.38 0 1 0 0 2.76h9.6a1.38 1.38 0 1 0 0-2.76z"/></svg>
             <span>LeetCode</span></a></li>
         </ul>
+        </div>
+        <figure class="hero-photo reveal">
+          <picture>
+            <source srcset="profile.webp" type="image/webp" />
+            <img src="profile.jpg" alt="Dhruv Kumar" width="640" height="800" fetchpriority="high" />
+          </picture>
+        </figure>
       </div>
     </section>
 
@@ -115,7 +123,7 @@
           </p>
           <p>
             Most of my work is about doing things correctly at scale: making consumers idempotent,
-            classifying failures, choosing delivery semantics deliberately, and debugging production with ELK and consumer lag.
+            classifying failures, choosing delivery semantics deliberately, and debugging production with Kibana, Grafana dashboards and consumer lag.
             Outside work, I build systems like <a href="#projects">LedgerPay</a> to go deeper on distributed money-movement problems.
           </p>
           <ul class="facts">
@@ -152,11 +160,11 @@
                 <li>Enhanced the <strong>campaign scheduler and audience pipeline</strong> of a multi-tenant notification platform (8 microservices) with set-based SQL audience resolution, suppression filters and fan-out to tenant-specific Kafka topics.</li>
                 <li>Implemented delivery-status flows with <strong>Kafka audit consumers</strong>, retry topics, DLT, idempotent status updates, Redis-based de-duplication and failure-reason classification, sustaining a <strong>99% FCM delivery success rate</strong>.</li>
                 <li>Built <strong>asynchronous campaign reports with AWS S3 pre-signed URLs</strong>, removing download size limits.</li>
-                <li>Built pause/resume/stop campaign controls and in-app pull messaging; debugged production issues with ELK.</li>
+                <li>Built pause/resume/stop campaign controls and in-app pull messaging; debugged production issues with <strong>ELK (Kibana)</strong> and <strong>Prometheus/Grafana</strong> dashboards.</li>
                 <li>Drove <strong>AI-assisted development</strong> with Claude Code and Cursor AI, using read-only MCP integrations to the database, Jira and ELK, and built <strong>Playwright</strong> end-to-end regression tests.</li>
               </ul>
               <ul class="chips" aria-label="Technologies">
-                <li>Java 21</li><li>Spring Boot 3</li><li>Kafka</li><li>MySQL</li><li>Redis</li><li>FCM</li><li>AWS S3</li><li>ELK</li><li>Playwright</li>
+                <li>Java 21</li><li>Spring Boot 3</li><li>Kafka</li><li>MySQL</li><li>Redis</li><li>FCM</li><li>AWS S3</li><li>ELK</li><li>Prometheus</li><li>Grafana</li><li>Playwright</li>
               </ul>
             </div>
           </li>
@@ -276,8 +284,8 @@
             <ul class="chips"><li>Claude Code</li><li>Cursor AI</li><li>MCP (DB, Jira, ELK)</li></ul>
           </div>
           <div class="skill-card reveal">
-            <h3>Testing &amp; Tools</h3>
-            <ul class="chips"><li>JUnit 5</li><li>Mockito</li><li>Testcontainers</li><li>Playwright</li><li>ELK</li><li>Docker</li><li>Maven</li><li>Git</li><li>GitHub Actions</li><li>Postman</li></ul>
+            <h3>Testing, Tools &amp; Observability</h3>
+            <ul class="chips"><li>JUnit 5</li><li>Mockito</li><li>Testcontainers</li><li>Playwright</li><li>ELK (Kibana)</li><li>Prometheus</li><li>Grafana</li><li>Docker</li><li>Maven</li><li>Git</li><li>GitHub Actions</li><li>Postman</li></ul>
           </div>
           <div class="skill-card reveal">
             <h3>Education</h3>
